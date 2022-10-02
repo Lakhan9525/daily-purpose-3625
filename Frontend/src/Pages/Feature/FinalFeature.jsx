@@ -1,15 +1,16 @@
-import React from 'react'
-import Feature from './Feature'
+import React from "react";
+import Footer from "../../Components/Footer/Footer";
+import Navbar from "../../Components/Navbar/Navbar";
+import Feature from "./Feature";
 
 const FinalFeature = () => {
   return (
     <>
-    <Feature/>
-    
+      <Navbar />
+      <Feature />
+      <Footer />
     </>
-    
+  );
+};
 
-  )
-}
-
-export default FinalFeature
+export default FinalFeature;
